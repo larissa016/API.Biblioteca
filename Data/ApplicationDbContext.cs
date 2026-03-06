@@ -22,6 +22,14 @@ namespace API.Biblioteca.Data
         // Propriedade de navegação para a relação muitos-para-muitos com Livro
         public DbSet<LivroGenero>? LivrosGeneros { get; set; }
 
+        public DbSet<API.Biblioteca.Models.Cliente> Cliente { get; set; } = default!;
+
+        public DbSet<API.Biblioteca.Models.Emprestimo> Emprestimo { get; set; } = default!;
+
+        public DbSet<API.Biblioteca.Models.EmprestimoLivro> EmprestimoLivro { get; set; } = default!;
+
+        public DbSet<API.Biblioteca.Models.Devolucao> Devolucao { get; set; } = default!;
+
     }
 
 }
